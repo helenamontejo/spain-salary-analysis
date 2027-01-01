@@ -1,6 +1,6 @@
 # Spain salary analysis (1995-2022)
 
-Coursework notebook, completed in December 2025 and revised in December 2026, going beyond the course requirements. It combines Spanish population data with seven editions of the Wage Structure Survey (*Encuesta de Estructura Salarial*) from the National Statistics Institute (INE).
+Notebook completed in December 2025 and revised in December 2026. It combines Spanish population data with seven editions of the Wage Structure Survey (*Encuesta de Estructura Salarial*) from the National Statistics Institute (INE).
 
 [`salary_analysis.ipynb`](salary_analysis.ipynb) covers:
 
